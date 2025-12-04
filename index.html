@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio – Nicho</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h2 class="logo">My<span>Portofolio</span></h2>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#achievement">Achievement</a></li>
+        </ul>
+    </nav>
+    <button id="toggleDark" title="Toggle Theme">🌙</button>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Hello, I’m <span>Nicho!</span></h1>
+        <p>Front End Developer – passionate about building clean & modern UI.</p>
+        <div class="cta-buttons">
+            <button class="btn primary" id="contactBtn">Contact Me</button>
+            <a href="#projects" class="btn secondary">View Achievement</a>
+        </div>
+    </div>
+    <div class="hero-img">
+        <img src="Photos/My_Photo_Formal.jpg" alt="Photo of Nicho">
+    </div>
+</section>
+
+<section id="about" class="section-container">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-desc">
+        Hai, I am Nicho. 
+        third semester Computer Science student with a strong interest in Web Development.
+        Currently focusing on Front-End technologies like HTML, CSS, and JavaScript. 
+        I enjoy turning complex problems into simple, beautiful, and intuitive interface designs. 
+        I am eager to learn new technologies and contribute to real world projects.
+    </p>
+</section>
+
+<section id="skills" class="section-container">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Problem Solving</div>
+        <div class="skill-card">Adaptability</div>
+        <div class="skill-card">Teamwork</div>
+    </div>
+</section>
+
+<section id="projects" class="section-container">
+    <h2 class="section-title">Achievement</h2>
+    <div class="projects-container">
+        <button class="scroll-btn scroll-left" id="scrollLeft">❮</button>
+        <div class="projects-grid" id="projectsGrid">
+            <div class="project-card">
+                <img src="Photos/Duta Inspirasi Indonesia Batch 15.jpg" alt="Duta Inspirasi Indonesia" class="card-img">
+                <div class="card-content">
+                    <h3>Duta Inspirasi Indonesia Batch 15</h3>
+                    <p>Diprakarsai oleh Kementrian Pemuda & Olahraga yang bekerja sama dengan Duta Inspirasi Indonesia 
+                        untuk menumbuhkan pemuda yang inspiratif.</p>
+                    <a href="#" class="link">Live Demo &rarr;</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="Photos/Aba Kotawaringin Barat.jpg" alt="Aba Kotawaringin Barat" class="card-img">
+                <div class="card-content">
+                    <h3>Aba Kotawaringin Barat 2023</h3>
+                    <p>Menjadi salah satu respresentatif Pariwisata dan Wisata Alam di kabupaten Kotawaringin Barat Kotawaringin
+                        Barat provinsi Kalimantan Tengah.</p>
+                    <a href="#" class="link">Live Demo &rarr;</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="Photos/BA_IYE.jpg" alt="BA IYE" class="card-img">
+                <div class="card-content">
+                    <h3>Brand Ambassador IYE</h3>
+                    <p>Menjadi wajah dari platform International Youth Exchange (IYE) dengan mempromosikan segala bentuk kegiatan dan event
+                        yang ingin dilaksanakan, tepatnya dinegara Singapore & Malaysia.</p>
+                    <a href="#" class="link">Live Demo &rarr;</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="Photos/1st Robot Soccer.jpg" alt="Robot Soccer" class="card-img-soccer">
+                <div class="card-content">
+                    <h3>1st Robot Soccer Competition</h3>
+                    <p>Juara 1 di ajang Robot Soccer Competition tingkat universitas yang diselenggari oleh UKM Robotika
+                        Universitas Teknologi Yogyakarta tahun 2025.</p>
+                    <a href="#" class="link">Live Demo &rarr;</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="Photos/Putra Dirgantara.jpg" alt="Putra Dirgantara" class="card-img-dirgantara">
+                <div class="card-content">
+                    <h3>Putra Dirgantara Kalimantan Tengah</h3>
+                    <p>Menjadi wajah inspiratif di bidang kedirgantaraan, terkhusunya di pangkalan TNI Angakatan Udara Lanud Iskandar kabupaten Kotawaringin Barat.</p>
+                    <a href="#" class="link">Live Demo &rarr;</a>
+                </div>
+            </div>
+        </div>
+        <button class="scroll-btn scroll-right" id="scrollRight">❯</button>
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+    <h2>Let's Work Together</h2>
+    <p>Tertarik untuk kolaborasi atau punya pertanyaan?</p>
+    <a href="mailto:nichoariesetiawan@gmail.com" class="btn primary">Kirim Email</a>
+    
+    <footer class="footer">
+        <p>&copy; 2025 Nicho Arie Setiawan. All rights reserved.</p>
+    </footer>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
